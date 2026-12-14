@@ -41,8 +41,7 @@ nav a[aria-current="page"]{background:var(--ink);color:#fff}
 .promise-chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.2rem 0 0}
 .promise-chips li{background:var(--white);border:2px solid var(--soft);padding:.35rem .85rem;border-radius:999px;font-weight:800;font-size:.95rem}
 .hero-art{position:relative;justify-self:center;max-width:430px;width:100%}
-.device{background:#1d1a2b;padding:12px;border-radius:38px;box-shadow:var(--shadow)}
-.device img{border-radius:28px;width:100%}
+.ipad img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 10px rgba(41,61,110,.26))}
 .hero-art .blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(2px)}
 .b1{width:200px;height:200px;background:var(--uni1);top:-30px;left:-40px}
 .b2{width:160px;height:160px;background:var(--ocean1);bottom:-20px;right:-30px}
@@ -65,11 +64,9 @@ section{padding:3rem 0}
 .world.space{background:linear-gradient(135deg,var(--space1),var(--space2))}
 .world.season{background:linear-gradient(135deg,var(--season2),#8a2350)}
 .world.uni{background:linear-gradient(135deg,#7d5fc4,#5b3fa6)}
-.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem .25rem 1.25rem;margin:0;list-style:none}
+.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.25rem .75rem 2.25rem;margin:0;list-style:none}
 .gallery li{scroll-snap-align:center}
 .gallery figure{margin:0}
-.gallery .device{padding:8px;border-radius:26px}
-.gallery .device img{border-radius:19px}
 .gallery figcaption{font-weight:800;text-align:center;margin-top:.6rem;font-size:.98rem}
 .features{display:grid;gap:1rem;list-style:none;padding:0;margin:0}
 .features li{background:var(--white);border-radius:22px;padding:1.1rem 1.2rem;border:3px solid var(--soft)}
@@ -121,22 +118,25 @@ footer a{color:var(--ink);font-weight:800}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 
-/* iPhone Duo section */
+/* iPhone Duo section. The device frames are the real iPhone Duo Simulator art with the screens cut out and the site's own sample screenshots composited in (images/*-framed.webp). */
 .duo-sec{background:linear-gradient(180deg,#eaf4fd 0%,#f4eefb 100%);border-radius:var(--radius) var(--radius) 0 0}
 .duo-intro{max-width:60ch;color:var(--ink-soft);font-size:1.1rem}
-.duo-modes{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:1.2rem}
-.duo-mode{background:var(--white);border-radius:var(--radius);padding:1rem 1rem 1.2rem;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.duo-modes{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:1.2rem;grid-template-columns:1fr}
+.duo-mode{background:var(--white);border-radius:var(--radius);padding:1rem 1rem 1.2rem;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
 .duo-mode h3{margin:.9rem 0 .25rem;font-size:1.35rem}
 .duo-mode p{margin:0;color:var(--ink-soft)}
-.duo-shots{display:grid;gap:.6rem;align-items:end;justify-content:center;background:var(--paper);border-radius:20px;padding:.8rem}
-.duo-shots img{border-radius:14px;box-shadow:0 4px 14px rgba(41,61,110,.22);width:100%;height:auto}
-.duo-portrait{grid-template-columns:repeat(2,minmax(0,1fr))}
-.duo-single{grid-template-columns:minmax(0,62%)}
-.duo-wide{grid-template-columns:1fr}
-@media (min-width:700px){
-  .duo-modes{grid-template-columns:repeat(2,1fr)}
-}
-@media (min-width:1000px){
-  .duo-modes{grid-template-columns:1fr 1.5fr}
-  .duo-single{grid-template-columns:minmax(0,70%)}
+.duo-shots{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;flex:1 1 auto;background:radial-gradient(ellipse at 50% 35%,#fffdf6 0%,var(--paper) 55%,#f7eed6 100%);border-radius:20px;padding:1.6rem 1rem}
+.duo-shots img{display:block;width:100%;height:auto;filter:drop-shadow(0 12px 16px rgba(41,61,110,.28))}
+.duo-laptop-img{max-width:520px}
+.duo-open-img{max-width:540px}
+.duo-folded-shots{flex-direction:row;gap:5%}
+.duo-folded-shots img{width:46%;max-width:270px}
+@media (min-width:900px){
+  .duo-modes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .duo-feature{grid-column:1/-1;flex-direction:row;align-items:center;gap:2.2rem;padding:1.2rem 2.2rem 1.2rem 1.2rem}
+  .duo-feature-alt{flex-direction:row-reverse;padding:1.2rem 1.2rem 1.2rem 2.2rem}
+  .duo-feature .duo-shots{flex:1 1 58%}
+  .duo-feature .duo-copy{flex:1 1 42%}
+  .duo-feature h3{font-size:1.8rem;margin-top:0}
+  .duo-feature p{font-size:1.15rem}
 }
