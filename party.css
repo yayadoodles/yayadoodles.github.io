@@ -1,0 +1,20 @@
+/* Printing and parties section (draft). */
+.party-sec{background:linear-gradient(180deg,#fff4dc 0%,#ffeede 100%);border-radius:var(--radius) var(--radius) 0 0}
+.party-intro{max-width:62ch;color:var(--ink-soft);font-size:1.1rem}
+.party-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;margin-top:1.6rem}
+.party-card{background:var(--white);border-radius:var(--radius);padding:1rem 1rem 1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+.party-art{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 35%,#fffdf6 0%,var(--paper) 55%,#f7eed6 100%);border-radius:20px;padding:1.2rem .8rem;aspect-ratio:4/3}
+.party-art img{width:100%;height:auto;max-height:100%;object-fit:contain}
+.party-art img[src*="framed"]{filter:drop-shadow(0 12px 16px rgba(41,61,110,.28))}
+.party-card h3{margin:1rem 0 .3rem;font-size:1.35rem}
+.party-card p{margin:0;color:var(--ink-soft)}
+.party-ways{list-style:none;padding:0;margin:.4rem 0 1rem;display:grid;gap:.8rem}
+.party-ways li{background:var(--paper);border:3px solid var(--soft);border-radius:20px;padding:.9rem 1.1rem;color:var(--ink-soft)}
+.party-ways strong{color:var(--ink)}
+.party-small{font-size:.98rem}
+.party-note{margin:1.2rem 0 0;color:var(--ink-soft);font-size:.95rem}
+@media (min-width:800px){
+  .party-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .party-card-wide{grid-column:1/-1}
+  .party-ways{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

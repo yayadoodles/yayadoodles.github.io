@@ -140,3 +140,15 @@ footer a{color:var(--ink);font-weight:800}
   .duo-feature h3{font-size:1.8rem;margin-top:0}
   .duo-feature p{font-size:1.15rem}
 }
+
+/* iPad landscape frames (real iPad Simulator landscape art with the new App Store iPad screenshots). */
+.hero-art-land{max-width:620px}
+.gallery-land{grid-auto-columns:88%}
+@media (min-width:700px){
+  .gallery-land{grid-auto-columns:58%}
+}
+@media (min-width:1000px){
+  .gallery-land{grid-template-columns:repeat(6,1fr);gap:1.4rem 1.2rem}
+  .gallery-land li{grid-column:span 2}
+  .gallery-land li:nth-last-child(1):nth-child(3n+1){grid-column:3/span 2}
+}

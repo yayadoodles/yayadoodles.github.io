@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#fffaed">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="party.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,9 +37,9 @@
         <li>No ads</li><li>No in-app purchases</li><li>No accounts</li><li>Works offline</li>
       </ul>
     </div>
-    <div class="hero-art">
+    <div class="hero-art hero-art-land">
       <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span><span class="blob b3" aria-hidden="true"></span>
-      <div class="ipad float"><img src="images/ipad-ocean-framed.webp" alt="YaYa Doodles on iPad: colorful sample creatures swimming in the Sunny Reef ocean" width="800" height="1042"></div>
+      <div class="ipad float"><img src="images/ipad-land-woodland-framed.webp" alt="YaYa Doodles on iPad, held sideways: a woodland scene with a sample owl, bear, mushroom and squirrel, each with a name label" width="1040" height="798" fetchpriority="high"></div>
     </div>
   </div>
 </section>
@@ -73,15 +74,14 @@
   <div class="wrap">
     <h2 id="shots-title">A peek inside</h2>
     <p>Screenshots from the app with sample drawings.<span class="sr-hint"> On a phone, swipe sideways to see more.</span></p>
-    <ul class="gallery" tabindex="0" aria-label="App screenshots">
-      <li><figure><div class="ipad"><img src="images/ipad-ocean-framed.webp" alt="The Sunny Reef ocean scene with colorful sample fish, a whale, a turtle, a dolphin, an octopus and more swimming" width="800" height="1042" loading="lazy"></div><figcaption>Sunny Reef</figcaption></figure></li>
-      <li><figure><div class="ipad"><img src="images/ipad-unicorn-framed.webp" alt="The painted Rainbow Meadow scene in the Unicorn world with colored unicorns, a fairy and a baby dragon" width="800" height="1042" loading="lazy"></div><figcaption>Rainbow Meadow</figcaption></figure></li>
-      <li><figure><div class="ipad"><img src="images/ipad-space-framed.webp" alt="The Ring Planet space scene with an astronaut, a rocket, a flying saucer and a friendly alien floating" width="800" height="1042" loading="lazy"></div><figcaption>Ring Planet</figcaption></figure></li>
-      <li><figure><div class="ipad"><img src="images/ipad-woods-framed.webp" alt="The Autumn Woods scene with a colored bear, deer, owl, hedgehog, squirrel and raccoon" width="800" height="1042" loading="lazy"></div><figcaption>Autumn Woods</figcaption></figure></li>
-      <li><figure><div class="ipad"><img src="images/ipad-winter-framed.webp" alt="The Ice Rink scene with a snowman, penguin, reindeer, polar bear and moose" width="800" height="1042" loading="lazy"></div><figcaption>Ice Rink</figcaption></figure></li>
-      <li><figure><div class="ipad"><img src="images/ipad-draw-framed.webp" alt="The drawing screen with a coloring page, crayons, markers and a paint bucket" width="800" height="1042" loading="lazy"></div><figcaption>Draw on screen</figcaption></figure></li>
-      <li><figure><div class="ipad"><img src="images/ipad-meet-framed.webp" alt="The Meet your creature card showing a colored bear with its name, hello and fun fact" width="800" height="1042" loading="lazy"></div><figcaption>Meet your creature</figcaption></figure></li>
-      <li><figure><div class="ipad"><img src="images/ipad-home-framed.webp" alt="Home screen: a storybook world map with islands for each world" width="800" height="1042" loading="lazy"></div><figcaption>The world map</figcaption></figure></li>
+    <ul class="gallery gallery-land" tabindex="0" aria-label="App screenshots">
+      <li><figure><div class="ipad"><img src="images/ipad-land-home-framed.webp" alt="Home screen on iPad, held sideways: the YaYa Doodles world map with round islands for Ocean, Woodland, Space, Seasons and Fantasy" width="1040" height="798" loading="lazy"></div><figcaption>The world map</figcaption></figure></li>
+      <li><figure><div class="ipad"><img src="images/ipad-land-coloring-pages-framed.webp" alt="The Coloring Pages window on iPad, with Space pages such as Astronaut, Rocket and Flying Saucer, each with Print and Share buttons" width="1040" height="798" loading="lazy"></div><figcaption>Pick a page</figcaption></figure></li>
+      <li><figure><div class="ipad"><img src="images/ipad-land-bear-coloring-framed.webp" alt="The drawing screen on iPad with a colored sample bear on the page and the crayon, marker, pencil and paint bucket tools below" width="1040" height="798" loading="lazy"></div><figcaption>Draw on screen</figcaption></figure></li>
+      <li><figure><div class="ipad"><img src="images/ipad-land-rainbow-turtle-framed.webp" alt="The drawing screen on iPad with a sample sea turtle whose shell is colored in bright rainbow patches, with crayons below" width="1040" height="798" loading="lazy"></div><figcaption>Color a sea turtle</figcaption></figure></li>
+      <li><figure><div class="ipad"><img src="images/ipad-land-woodland-framed.webp" alt="The woodland scene on iPad with a sample owl, bear, mushroom and squirrel among green trees" width="1040" height="798" loading="lazy"></div><figcaption>Woodland</figcaption></figure></li>
+      <li><figure><div class="ipad"><img src="images/ipad-land-space-zippy-framed.webp" alt="The Ring Planet space scene on iPad with a sample astronaut in a striped scarf standing on the planet" width="1040" height="798" loading="lazy"></div><figcaption>Ring Planet</figcaption></figure></li>
+      <li><figure><div class="ipad"><img src="images/ipad-land-meet-wiggles-framed.webp" alt="The Meet Wiggles card on iPad showing a colored sample rocket with its name, hello and a fun fact, and a Release button" width="1040" height="798" loading="lazy"></div><figcaption>Meet your creature</figcaption></figure></li>
     </ul>
   </div>
 </section>
@@ -129,6 +129,37 @@
       </li>
     </ul>
     <p class="duo-note">Screenshots from the app with sample creatures.</p>
+  </div>
+</section>
+
+<section class="party-sec" id="parties" aria-labelledby="party-title">
+  <div class="wrap">
+    <p class="badge">Parties and playdates</p>
+    <h2 id="party-title">Print, color and celebrate together</h2>
+    <p class="party-intro">Print a stack of coloring pages, hand out crayons, and let every guest make a creature of their own. Then scan each page and watch the whole party come alive in one big world, on the screen or up on the TV.</p>
+    <div class="party-grid">
+      <article class="party-card">
+        <div class="party-art"><img src="images/party-printable-pages.webp" alt="Three printable YaYa Doodles coloring pages fanned out: Color your Balloon, Color your Unicorn and Color your Sea Turtle, each with a black frame, a small square code, and Name and Message boxes" width="1693" height="1087" loading="lazy"></div>
+        <h3>Print coloring pages</h3>
+        <p>Open <strong>Coloring Pages</strong> on the Home screen and print one page, a whole world, or every page at once. <strong>Share</strong> saves the pages as a PDF to print later or from a computer. Pages are US Letter, landscape, and A4 works too.</p>
+      </article>
+      <article class="party-card">
+        <div class="party-art"><img src="images/ipad-land-coloring-pages-framed.webp" alt="The Coloring Pages screen on iPad, with the Space pages listed and Print and Share buttons beside each one, and a Show on TV button at the top" width="1040" height="798" loading="lazy"></div>
+        <h3>Everyone makes their own creature</h3>
+        <p>Each page has a <strong>Name</strong> box and a <strong>Message</strong> box, so every guest can name their creature and choose what it says. A grown-up scans the pages one by one, and each creature joins the scene with its own name and words.</p>
+      </article>
+      <article class="party-card party-card-wide">
+        <div class="party-copy">
+          <h3>Put the world on the TV</h3>
+          <ul class="party-ways">
+            <li><strong>With a cable:</strong> connect the iPad to a TV or projector with a USB-C to HDMI adapter. The adventure fills the TV, and the iPad turns into a control center with big Draw, Scan and Creatures buttons.</li>
+            <li><strong>With AirPlay:</strong> no cable needed. Put the device and an Apple TV or AirPlay TV on the same Wi-Fi, then use Screen Mirroring in Control Center. The <strong>Show on TV</strong> button on Home shows the steps.</li>
+          </ul>
+          <p class="party-small">Tip for long parties: an adapter with a USB-C charging port lets the iPad charge while it's connected. Keep a separate adventure for each party, like “Birthday”.</p>
+        </div>
+      </article>
+    </div>
+    <p class="party-note">Printing and sharing sit behind a quick grown-ups-only check. Coloring pages and screenshots are samples from the app.</p>
   </div>
 </section>
 
